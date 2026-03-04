@@ -1,0 +1,23 @@
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.pyo
+.Python
+*.so
+.env
+.env.local
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# IDE / OS
+.DS_Store
+.idea/
+*.swp
+*.swo
+
+# Optional: uncomment to avoid committing generated CSV (keep for demo)
+# first assignment/semantic_firewall_logs.csv
